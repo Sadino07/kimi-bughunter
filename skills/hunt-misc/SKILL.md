@@ -1,8 +1,8 @@
 ---
 name: hunt-misc
-description: Hunting skill for misc vulnerabilities. Built from 225 public bug bounty reports.
+description: Hunting skill for misc vulnerabilities. Built from public bug bounty reports.
 type: prompt
-whenToUse: Hunting skill for misc vulnerabilities. Built from 225 public bug bounty reports. Use when hunting misc on any target.
+whenToUse: Hunting skill for misc vulnerabilities. Built from public bug bounty reports. Use when hunting misc on any target.
 ---
 
 ## Crown Jewel Targets

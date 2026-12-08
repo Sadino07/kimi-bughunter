@@ -1,8 +1,8 @@
 ---
 name: hunt-oauth
-description: Hunting skill for oauth vulnerabilities. Built from 19 public bug bounty reports.
+description: Hunting skill for oauth vulnerabilities. Built from 22 cited public bug bounty reports.
 type: prompt
-whenToUse: Hunting skill for oauth vulnerabilities. Built from 19 public bug bounty reports. Use when hunting oauth on any target.
+whenToUse: Hunting skill for oauth vulnerabilities. Built from 22 cited public bug bounty reports. Use when hunting oauth on any target.
 ---
 
 ## Crown Jewel Targets

@@ -1,8 +1,8 @@
 ---
 name: hunt-idor
-description: Hunting skill for idor vulnerabilities. Built from 26 public bug bounty reports.
+description: Hunting skill for idor vulnerabilities. Built from 39 cited public bug bounty reports.
 type: prompt
-whenToUse: Hunting skill for idor vulnerabilities. Built from 26 public bug bounty reports. Use when hunting idor on any target.
+whenToUse: Hunting skill for idor vulnerabilities. Built from 39 cited public bug bounty reports. Use when hunting idor on any target.
 ---
 
 ## Crown Jewel Targets

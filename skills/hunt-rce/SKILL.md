@@ -1,8 +1,8 @@
 ---
 name: hunt-rce
-description: Hunting skill for rce vulnerabilities. Built from 67 public bug bounty reports.
+description: Hunting skill for rce vulnerabilities. Built from 87 cited public bug bounty reports.
 type: prompt
-whenToUse: Hunting skill for rce vulnerabilities. Built from 67 public bug bounty reports. Use when hunting rce on any target.
+whenToUse: Hunting skill for rce vulnerabilities. Built from 87 cited public bug bounty reports. Use when hunting rce on any target.
 ---
 
 ## Autonomous Testing Priority
